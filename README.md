@@ -24,7 +24,7 @@
       <p>É nessa transformação que concentro minha atuação.</p>
       <p>Sou Mestre em Administração, profissional do Banco do Brasil e docente na Escola Nacional de Administração Pública (ENAP). Minha trajetória reúne mais de 15 anos de experiência em gestão, agilidade organizacional, governança, inovação e transformação de sistemas de trabalho.</p>
       <p>Atualmente, direciono minha atuação para a Inteligência Artificial aplicada à Agilidade, explorando como IA generativa, agentes inteligentes e automação podem transformar a maneira como as organizações trabalham e entregam valor.</p>
-      <p>Minha experiência com Kanban, gestão de fluxo e melhoria contínua me trouxe uma convção: acelerar tarefas não significa necessariamente gerar mais valor. Na era da IA, essa distinção se torna ainda mais importante.</p>
+      <p>Minha experiência com Kanban, gestão de fluxo e melhoria contínua me trouxe uma convicção: acelerar tarefas não significa necessariamente gerar mais valor. Na era da IA, essa distinção se torna ainda mais importante.</p>
       <p>Não basta automatizar processos existentes. Precisamos repensar como o trabalho é organizado, como as decisões são tomadas e como pessoas e sistemas inteligentes podem colaborar.</p>
       <p>É nessa interseção entre Inteligência Artificial, Agilidade e Gestão que busco desenvolver conhecimento, experimentar novas abordagens e contribuir para a evolução das organizações.</p>
       <p>Acredito que o futuro não pertence simplesmente às organizações que adotarem mais Inteligência Artificial, mas àquelas que souberem transformar sua forma de trabalhar a partir dela.</p>
