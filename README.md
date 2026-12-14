@@ -19,13 +19,18 @@
   <tr style="border: none;">
     <td width="60%" style="border: none;">
       <h2>👨‍💻 Sobre Mim</h2>
-      <p>Sou <b>Mestre em Administração</b> e atuo como <b>Gerente de Equipe CoE Agilidade</b> no Banco do Brasil. Acredito que a tecnologia e a agilidade são meios para entregar valor real para as pessoas.</p>
-      <ul>
-        <li>🎯 <b>Foco:</b> Otimizar processos, gerir mudanças organizacionais e escalar times.</li>
-        <li>📊 <b>Especialidade:</b> Métricas de Fluxo (Lead Time, Throughput, CFD, WIP Limits).</li>
-        <li>💡 <b>Mentalidade:</b> Agilidade vai muito além de frameworks; é sobre cultura, adaptação e pessoas em primeiro lugar.</li>
-        <li>🌱 <b>Atualmente:</b> Liderando times de alta performance e disseminando a cultura Lean-Agile.</li>
-      </ul>
+      <p>A Inteligência Artificial está mudando o trabalho. Mas será que estamos preparados para mudar a forma como o gerenciamos?</p>
+      <p>Acredito que a maior transformação provocada pela IA não será apenas tecnológica. Ela estará na maneira como as organizações tomam decisões, organizam o trabalho, desenvolvem pessoas e geram valor.</p>
+      <p>É nessa transformação que concentro minha atuação.</p>
+      <p>Sou Mestre em Administração, profissional do Banco do Brasil e docente na Escola Nacional de Administração Pública (ENAP). Minha trajetória reúne mais de 15 anos de experiência em gestão, agilidade organizacional, governança, inovação e transformação de sistemas de trabalho.</p>
+      <p>Atualmente, direciono minha atuação para a Inteligência Artificial aplicada à Agilidade, explorando como IA generativa, agentes inteligentes e automação podem transformar a maneira como as organizações trabalham e entregam valor.</p>
+      <p>Minha experiência com Kanban, gestão de fluxo e melhoria contínua me trouxe uma convção: acelerar tarefas não significa necessariamente gerar mais valor. Na era da IA, essa distinção se torna ainda mais importante.</p>
+      <p>Não basta automatizar processos existentes. Precisamos repensar como o trabalho é organizado, como as decisões são tomadas e como pessoas e sistemas inteligentes podem colaborar.</p>
+      <p>É nessa interseção entre Inteligência Artificial, Agilidade e Gestão que busco desenvolver conhecimento, experimentar novas abordagens e contribuir para a evolução das organizações.</p>
+      <p>Acredito que o futuro não pertence simplesmente às organizações que adotarem mais Inteligência Artificial, mas àquelas que souberem transformar sua forma de trabalhar a partir dela.</p>
+      <p>A questão não é apenas o que podemos fazer com IA. É o que precisamos mudar para aproveitar seu verdadeiro potencial.</p>
+      <p>É sobre isso que gosto de refletir, aprender, experimentar e compartilhar por aqui.</p>
+      <p><b>Principais competências:</b> Metodologias Ágil • Kanban • Gamificação • Formação de equipes multifuncionais • Gestão de mudanças</p>
     </td>
     <td width="40%" align="center" style="border: none;">
       <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=kleberfkra&layout=compact&theme=vision-friendly-dark&hide_border=true&bg_color=0D1117" width="90%" alt="Top Linguagens" />
