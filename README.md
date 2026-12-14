@@ -40,6 +40,33 @@
 
 ---
 
+<h2 align="center">🚀 Projetos em produção</h2>
+
+<table align="center" width="100%" style="border: none;">
+  <tr style="border: none;">
+    <td width="50%" style="border: none; vertical-align: top;">
+      <b><a href="https://alemdooffice.com.br">Alem do Office</a></b><br>
+      Site do curso Copilot além do Office.
+    </td>
+    <td width="50%" style="border: none; vertical-align: top;">
+      <b><a href="https://pontobatido.com.br">Ponto Batido</a></b><br>
+      Landing page do podcast, com episódios atualizados automaticamente.
+    </td>
+  </tr>
+  <tr style="border: none;">
+    <td width="50%" style="border: none; vertical-align: top;">
+      <b><a href="https://kleberfkra.github.io/okr-flow-coach/">OKR Flow Coach</a></b><br>
+      Coach de OKRs em página estática.
+    </td>
+    <td width="50%" style="border: none; vertical-align: top;">
+      <b><a href="https://agent-skills.techleads.club">Agent Skills</a></b><br>
+      Registro de skills validadas para agentes de código com IA.
+    </td>
+  </tr>
+</table>
+
+---
+
 <h2 align="center">🛠️ Minhas Ferramentas e Especialidades</h2>
 
 <p align="center">
